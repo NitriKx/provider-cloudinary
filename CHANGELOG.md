@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.2](https://github.com/NitriKx/provider-cloudinary/compare/v0.2.1...v0.2.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **ci:** [INFRA-6551] pull controller image before xpkg embedding ([72fb784](https://github.com/NitriKx/provider-cloudinary/commit/72fb7841f2cef217f7ac7fa1458af0c940fb59e3))
+* **upload-preset:** [COFO-2705] exclude eval from late initialization ([#5](https://github.com/NitriKx/provider-cloudinary/issues/5)) ([ccc0475](https://github.com/NitriKx/provider-cloudinary/commit/ccc047525ab5d4c1d4acd059561e8160a2c26eb6))
+
 ## [0.2.1](https://github.com/NitriKx/provider-cloudinary/compare/v0.2.0...v0.2.1) (2026-06-26)
 
 
