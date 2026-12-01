@@ -10,5 +10,6 @@ func Configure(p *ujconfig.Provider) {
 		r.Kind = "UploadPreset"
 		r.ShortGroup = "uploadpreset"
 		r.Version = "v1alpha1"
+		r.LateInitializer.IgnoredFields = append(r.LateInitializer.IgnoredFields, "eval")
 	})
 }
