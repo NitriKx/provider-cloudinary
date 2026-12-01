@@ -7,7 +7,7 @@ import (
 )
 
 func TestExternalNameConfigs_ContainsExpectedResources(t *testing.T) {
-	expected := []string{"cloudinary_folder", "cloudinary_trigger"}
+	expected := []string{"cloudinary_folder", "cloudinary_trigger", "cloudinary_upload_preset"}
 	for _, name := range expected {
 		if _, ok := ExternalNameConfigs[name]; !ok {
 			t.Errorf("ExternalNameConfigs missing expected resource %q", name)
